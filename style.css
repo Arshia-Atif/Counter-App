@@ -1,0 +1,31 @@
+h1{
+    font-size: 120px;
+    position: absolute;
+    top: 50px;
+    left: 630px;
+    font-family: 'Harrington';
+    color: rgb(5, 83, 90);
+    font-weight: 900;
+}
+h3{
+    position: absolute;
+    top: 250px;
+    font-size: 90px;
+    font-weight: 700;
+    left: 930px;
+}
+#all{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    position: absolute;
+    top: 520px;
+    left: 810px;
+}
+button{
+    width: 90px;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid rgb(5, 83, 90);
+    box-shadow: 2px 3px 15px black;
+}
